@@ -305,3 +305,7 @@ Feel free to contact me if you have any archives, anecdotes, or any other inform
 
 Thank you for reading, and I wish you a great day (:
 
+
+## License
+
+The code is under the MIT license, see [LICENSE](LICENSE). The teletext pages themselves remain the property of the RTBF and are not covered by this license.
